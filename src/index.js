@@ -248,28 +248,42 @@ function parseCommand(text) {
 function normalizeCategory(cat) {
     if (!cat) return cat;
     const key = cat.trim().toLowerCase();
-    const map = {
-        entr: "Entertainment",
-        ent: "Entertainment",
-        entertain: "Entertainment",
-        entertainment: "Entertainment",
+        const map = {
+        life: "Lifestyle",
+        lifestyle: "Lifestyle",
+        lifestyle: "Lifestyle",
+        shopping: "Lifestyle",
+
         investment: "Investments",
         invest: "Investments",
         investments: "Investments",
-        insurance: "Insurances",
-        insurances: "Insurances",
-        insur: "Insurances",
+        mf: "Investments",
+        sip: "Investments",
+        stock: "Investments",
+        stocks: "Investments",
+
         misc: "Miscellaneous",
         miscellaneous: "Miscellaneous",
+
         emi: "EMI",
+        loan: "EMI",
+
         bill: "Bills",
         bills: "Bills",
         subscription: "Bills",
+        subscriptions: "Bills",
         sub: "Bills",
+        wifi: "Bills",
+        recharge: "Bills",
+        netflix: "Bills",
+
         food: "Food",
         home: "Home",
-        wellness: "Wellness",
+        living: "Living",
+        rent: "Living",
+        pg: "Living",
         travel: "Travel",
+        wellness: "Wellness",
     };
 
     return map[key] || cat;
